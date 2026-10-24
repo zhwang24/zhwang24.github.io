@@ -1,13 +1,10 @@
 # main links links
 main:
-  - title: "About Me"
-    url: "/#about-me"
-
   - title: "News"
     url: "/#-news"
 
-  - title: "Publications"
-    url: "/#-publications"
+  - title: "Selected Publications"
+    url: "/#-selected-publications"
 
 #   - title: "Honors and Awards"
 #     url: "/#-honors-and-awards"
@@ -15,8 +12,8 @@ main:
   - title: "Research Experience"
     url: "/#-research-experience"
 
-  - title: "Educations"
-    url: "/#-educations"
+  - title: "Education"
+    url: "/#-education"
 
 #   - title: "Invited Talks"
 #     url: "/#-invited-talks"
