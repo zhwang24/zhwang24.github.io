@@ -6,10 +6,13 @@ main:
   - title: "Selected Publications"
     url: "/#-selected-publications"
 
+  - title: "Research Projects"
+    url: "/#-research-projects"
+
 #   - title: "Honors and Awards"
 #     url: "/#-honors-and-awards"
 
-  - title: "Research Experience"
+  - title: "Academic Appointments"
     url: "/#-research-experience"
 
   - title: "Education"
