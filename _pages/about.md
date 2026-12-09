@@ -25,6 +25,10 @@ As a postdoctoral researcher at the Polar Research Institute of China, I study c
 
 <ul class="news-timeline">
   <li class="news-item">
+    <div class="news-date">2026.12</div>
+    <div class="news-content">🎉🌟&nbsp; I received a grant through the <strong>Shanghai Rising-Star Program (STCSM)</strong> to study Arctic sea ice mass balance and its response to atmospheric circulation from a Lagrangian perspective.</div>
+  </li>
+  <li class="news-item">
     <div class="news-date">2026.07–09</div>
     <div class="news-content">🧊🚢&nbsp; Took part in the 16th Chinese National Arctic Research Expedition (CHINARE N16), carrying out sea-ice, oceanographic, and other fieldwork in the Arctic Ocean.</div>
   </li>
@@ -62,7 +66,9 @@ As a postdoctoral researcher at the Polar Research Institute of China, I study c
 
 # 🔬 Research Projects
 
-1. XXXX
+1. **STCSM Natural Science Foundation of Shanghai (Rising-Star Program)**<br>
+   A Lagrangian Perspective on Arctic Sea Ice Mass Balance Processes and Their Response to Atmospheric Circulation<br>
+   Principal Investigator · CNY 500,000 · Dec 2026 – Nov 2029 · Ongoing
 
 # 💼 Academic Appointments
 {: id="-research-experience"}
