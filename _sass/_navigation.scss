@@ -246,6 +246,12 @@
             -ms-transform: scaleX(1);
                 transform: scaleX(1); /* reveal*/
       }
+
+      &[aria-current="location"]:before {
+        height: 2px;
+        background: $info-color;
+        transform: scaleX(1);
+      }
     }
   }
 
@@ -264,6 +270,11 @@
       margin: 0;
       padding: 10px 20px;
       font-size: $type-size-5;
+
+      &[aria-current="location"] {
+        text-decoration: underline $info-color 2px;
+        text-underline-offset: 0.25em;
+      }
 
       &:hover {
         color: $masthead-link-color-hover;
